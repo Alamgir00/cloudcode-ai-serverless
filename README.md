@@ -1,5 +1,7 @@
 # CloudCode AI
 
+[![CloudCode CI](https://github.com/Alamgir00/cloudcode-ai-serverless/actions/workflows/ci.yml/badge.svg)](https://github.com/Alamgir00/cloudcode-ai-serverless/actions/workflows/ci.yml)
+
 ### Resilient Multi-Provider Serverless AI Code Generation
 
 An AI-powered code generation platform combining serverless
